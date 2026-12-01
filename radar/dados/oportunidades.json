@@ -1107,5 +1107,28 @@
     ],
     "detectadoEm": "2026-11-22T15:25:32.767Z",
     "estado": "NOVA"
+  },
+  {
+    "id": "x3bs60",
+    "termo": "discussion about the scaremongering campaign from random X accounts, to a list o",
+    "dor": "I wonder why is there no discussion about the scaremongering campaign from random X accounts, to a list of cryptographers behind cirg.org, all the way to Elon Musk about some \"statements\", something that Anthropic achieved, potentially breaking RSA-2048 and so on.",
+    "volumeEstimado": 100,
+    "urgencia": "MEDIA",
+    "score": 45,
+    "fatores": {
+      "velocidade": 44,
+      "dorExplicita": 30,
+      "volume": 44.09507022321814,
+      "viabilidade": 63,
+      "recorrencia": 46
+    },
+    "fontes": [
+      "https://news.ycombinator.com/item?id=50712014"
+    ],
+    "amostras": [
+      "I wonder why is there no discussion about the scaremongering campaign from random X accounts, to a list of cryptographers behind cirg.org, all the way to Elon Musk about some \"statements\", something t"
+    ],
+    "detectadoEm": "2026-12-01T21:21:10.617Z",
+    "estado": "NOVA"
   }
 ]
