@@ -131,33 +131,6 @@
     "estado": "NOVA"
   },
   {
-    "id": "i7ra12",
-    "termo": "playing with this toy has to be YouTube or any other \"bad\" thing, nor is it a gi",
-    "dor": "The harm described is just a vague allusion to the possibility that the child might watch more YouTube if they don't have the toy, but there's no reason that the alternative to playing with this toy has to be YouTube or any other \"bad\" thing, nor is it a given that LLM toys are even preferable to YouTube in the first p",
-    "volumeEstimado": 300,
-    "urgencia": "MEDIA",
-    "score": 59,
-    "fatores": {
-      "velocidade": 52,
-      "dorExplicita": 60,
-      "volume": 54.52846290306455,
-      "viabilidade": 71,
-      "recorrencia": 48
-    },
-    "fontes": [
-      "https://news.ycombinator.com/item?id=50697484",
-      "https://news.ycombinator.com/item?id=50696470",
-      "https://news.ycombinator.com/item?id=50618512"
-    ],
-    "amostras": [
-      "The harm described is just a vague allusion to the possibility that the child might watch more YouTube if they don't have the toy, but there's no reason that the alternative to playing with this toy h",
-      "I was banned about _15 years ago_ from adsense, adwords, youtube ads etc. Thank god it wasn't my whole account. I ran a tiny site that ran a diff on your friends list via the facebook api and showed y",
-      "I wish there was a fool-proof way to do this with WSL. If I put in a YubiKey in Windows, I should be able to use it in WSL, and when I SSH into another machine."
-    ],
-    "detectadoEm": "2026-11-30T11:45:28.658Z",
-    "estado": "NOVA"
-  },
-  {
     "id": "xwiepn",
     "termo": "plex media server malware exploitation",
     "dor": "PSA: Patch your Plex media server before someone hacks it · Hackers Exploit Plex2Shell Flaws to Install Crypto Miners and Linux Proxy Backdoor · Plex2Shell Exploit Chain Weaponized Against Plex Servers Hours After Disclosure",
@@ -413,6 +386,32 @@
       "A private alternative to cloud image converters and compressors"
     ],
     "detectadoEm": "2026-10-05T16:07:08.725Z",
+    "estado": "NOVA"
+  },
+  {
+    "id": "i7ra12",
+    "termo": "playing with this toy has to be YouTube or any other \"bad\" thing, nor is it a gi",
+    "dor": "The harm described is just a vague allusion to the possibility that the child might watch more YouTube if they don't have the toy, but there's no reason that the alternative to playing with this toy has to be YouTube or any other \"bad\" thing, nor is it a given that LLM toys are even preferable to YouTube in the first p",
+    "volumeEstimado": 200,
+    "urgencia": "MEDIA",
+    "score": 49,
+    "fatores": {
+      "velocidade": 48,
+      "dorExplicita": 30,
+      "volume": 50.67031326325076,
+      "viabilidade": 71,
+      "recorrencia": 47
+    },
+    "fontes": [
+      "https://news.ycombinator.com/item?id=50697484",
+      "https://news.ycombinator.com/item?id=50696470",
+      "https://news.ycombinator.com/item?id=50618512"
+    ],
+    "amostras": [
+      "The harm described is just a vague allusion to the possibility that the child might watch more YouTube if they don't have the toy, but there's no reason that the alternative to playing with this toy h",
+      "I was banned about _15 years ago_ from adsense, adwords, youtube ads etc. Thank god it wasn't my whole account. I ran a tiny site that ran a diff on your friends list via the facebook api and showed y"
+    ],
+    "detectadoEm": "2026-12-01T02:24:03.436Z",
     "estado": "NOVA"
   },
   {
