@@ -5,6 +5,18 @@
 
 ---
 
+## 2026-12
+
+### 2026-12-01 — Foto profissional (homenagem da cooperativa, 13/01) gerada com o clone
+
+**Pedido:** foto de paletó e gravata, escorado na mesa, mão no bolso, consultório chique, sorriso comedido, sem cara artificial.
+**Feito:** Soul `soul_2` "Dr Roberto Rodrigues" (16 fotos, o bom; ID no mestre `soul-id-roberto-higgsfield.md`). 2 rodadas × 4,
+2:3, 2K, + ampliação 4K da escolhida. Custo ≈ 10 créditos Higgsfield (saldo antes: 417).
+**Lição (gotcha):** prompt genérico ("solid build") **emagrece** o rosto e o corpo — a rodada 1 saiu irreconhecível para quem
+conhece o operador. Rodada 2 com porte descrito literalmente ("heavyset, full round face, fuller torso, suit cut for a larger
+frame, no slimming") + "tortoiseshell rectangular glasses" ficou fiel. Usar essa descrição em todo retrato do clone.
+**Escolhida:** rodada 2, variação 1 (sorriso fechado, mão direita no bolso, esquerda na mesa). Fotos fora do git (dado pessoal).
+
 ## 2026-11
 
 ### 2026-11-03 — Curso de edição com IA: produzido na nuvem (31/10), passado ao Mac e à venda desde 01/11
