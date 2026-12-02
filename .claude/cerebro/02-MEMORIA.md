@@ -16,6 +16,12 @@
 conhece o operador. Rodada 2 com porte descrito literalmente ("heavyset, full round face, fuller torso, suit cut for a larger
 frame, no slimming") + "tortoiseshell rectangular glasses" ficou fiel. Usar essa descrição em todo retrato do clone.
 **Escolhida:** rodada 2, variação 1 (sorriso fechado, mão direita no bolso, esquerda na mesa). Fotos fora do git (dado pessoal).
+**Ajustes do operador (02/12) → PREFERÊNCIA PERMANENTE de retrato:** (1) "um pouco mais magro, só um pouco" = meio-termo:
+"sturdy, solid build, full face but clean defined jawline, no double chin"; (2) **câmera de cima, nunca de baixo** ("camera
+slightly ABOVE eye level, chin slightly forward and down"); (3) **sorriso mínimo** ("lips closed, very subtle hint of a smile,
+warmth in the eyes, not grinning"); (4) roupa justa e alinhada: terno slim azul-marinho **vivo** (paletó = calça), camisa de
+linho branca. Sem gravata, a camisa estufa na cintura → com gravata fica mais alinhado. Rodada 5 = final; 2 ampliadas em 4K.
+Gotcha: plano starter = **máx. 4 gerações simultâneas**; esperar terminar antes de disparar mais.
 
 ## 2026-11
 
