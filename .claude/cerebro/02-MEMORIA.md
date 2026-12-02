@@ -22,6 +22,12 @@ slightly ABOVE eye level, chin slightly forward and down"); (3) **sorriso mínim
 warmth in the eyes, not grinning"); (4) roupa justa e alinhada: terno slim azul-marinho **vivo** (paletó = calça), camisa de
 linho branca. Sem gravata, a camisa estufa na cintura → com gravata fica mais alinhado. Rodada 5 = final; 2 ampliadas em 4K.
 Gotcha: plano starter = **máx. 4 gerações simultâneas**; esperar terminar antes de disparar mais.
+**Retrato no consultório real (02/12)** — foto da recepção enviada pelo operador (parede de pedra, placa dourada
+"DR. ROBERTO RODRIGUES", porta azul-cobalto, estantes verde-menta). Look: blazer caqui slim, camiseta preta gola V por dentro,
+jeans claro justo, cinto marrom, sem gravata/lenço. **Método que funciona:** `nano_banana_pro` + elemento
+`b27c8dcb…` + 2 `image_references` (foto do consultório + retrato aprovado `b5a7021a…` para o rosto) + posição explícita
+("on the LEFT third… sign on the RIGHT, completely visible"). **Não funciona:** `soul_2` + `soul_id` + foto do ambiente →
+gera a sala sem a pessoa e placa ilegível. Nano emagrece um pouco o corpo; o rosto fica reconhecível.
 
 ## 2026-11
 
