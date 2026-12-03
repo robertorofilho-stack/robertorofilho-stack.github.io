@@ -331,6 +331,29 @@
     "estado": "NOVA"
   },
   {
+    "id": "op7zp3",
+    "termo": "an AI system for this is not a perfect human review, but someone with very limit",
+    "dor": "I changed the reference to unguided bombs, but even if you use guided bombs or missiles, you are still faced with selecting where to drop them and the alternative to an AI system for this is not a perfect human review, but someone with very limited time, who is not able to parse all the same information as an AI system",
+    "volumeEstimado": 100,
+    "urgencia": "MEDIA",
+    "score": 51,
+    "fatores": {
+      "velocidade": 44,
+      "dorExplicita": 30,
+      "volume": 44.09507022321814,
+      "viabilidade": 88,
+      "recorrencia": 46
+    },
+    "fontes": [
+      "https://news.ycombinator.com/item?id=50744211"
+    ],
+    "amostras": [
+      "I changed the reference to unguided bombs, but even if you use guided bombs or missiles, you are still faced with selecting where to drop them and the alternative to an AI system for this is not a per"
+    ],
+    "detectadoEm": "2026-12-03T19:34:53.839Z",
+    "estado": "NOVA"
+  },
+  {
     "id": "6o8wim",
     "termo": "for that",
     "dor": "Yes, personalised software is a very useful field. Years ago, it was: is there an app for that? Now that's no longer the bottleneck, and you can make an app as individual as you like. That also means that selling apps gets more and more difficult, because everyone can build her or his own. Or will the AI agent make app",
@@ -1129,6 +1152,29 @@
       "I wonder why is there no discussion about the scaremongering campaign from random X accounts, to a list of cryptographers behind cirg.org, all the way to Elon Musk about some \"statements\", something t"
     ],
     "detectadoEm": "2026-12-01T21:21:10.617Z",
+    "estado": "NOVA"
+  },
+  {
+    "id": "cju59u",
+    "termo": "AI targeting isn't carpet bombing, it's humans using their human judgement and a",
+    "dor": "> especially when you consider the what the alternatives to targeted strikes were in the past (carpet bombing). What a massively false dichotomy you propose. The alternative to AI targeting isn't carpet bombing, it's humans using their human judgement and ability to adapt and incorporate new information doing the targe",
+    "volumeEstimado": 100,
+    "urgencia": "MEDIA",
+    "score": 45,
+    "fatores": {
+      "velocidade": 44,
+      "dorExplicita": 30,
+      "volume": 44.09507022321814,
+      "viabilidade": 63,
+      "recorrencia": 46
+    },
+    "fontes": [
+      "https://news.ycombinator.com/item?id=50743420"
+    ],
+    "amostras": [
+      "> especially when you consider the what the alternatives to targeted strikes were in the past (carpet bombing). What a massively false dichotomy you propose. The alternative to AI targeting isn't carp"
+    ],
+    "detectadoEm": "2026-12-03T19:34:53.839Z",
     "estado": "NOVA"
   }
 ]
