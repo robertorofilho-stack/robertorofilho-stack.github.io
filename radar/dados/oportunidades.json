@@ -1176,5 +1176,28 @@
     ],
     "detectadoEm": "2026-12-03T19:34:53.839Z",
     "estado": "NOVA"
+  },
+  {
+    "id": "s411h9",
+    "termo": "Social Security Numbers",
+    "dor": "How difficult would it be to devise an alternative to Social Security Numbers? Something more OAuth-y? Like I have a government account. Whenever I need to set up a bank account, apply for college, set up electrical service, change cable providers, etc. All I have to do is authenticate with my government account and co",
+    "volumeEstimado": 100,
+    "urgencia": "MEDIA",
+    "score": 45,
+    "fatores": {
+      "velocidade": 44,
+      "dorExplicita": 30,
+      "volume": 44.09507022321814,
+      "viabilidade": 63,
+      "recorrencia": 46
+    },
+    "fontes": [
+      "https://news.ycombinator.com/item?id=50764584"
+    ],
+    "amostras": [
+      "How difficult would it be to devise an alternative to Social Security Numbers? Something more OAuth-y? Like I have a government account. Whenever I need to set up a bank account, apply for college, se"
+    ],
+    "detectadoEm": "2026-12-04T19:44:46.295Z",
+    "estado": "NOVA"
   }
 ]
