@@ -354,6 +354,31 @@
     "estado": "NOVA"
   },
   {
+    "id": "8cbr5u",
+    "termo": "Grasshopper, but I've just added a chat window with pi on the backend to start w",
+    "dor": "I'm not going to share as it's too specific to my usage currently, but I have built something based on OpenOCCT that runs Typescript as CAD. Originally it was just for me to cad with as a friendlier (to me) alternative to Grasshopper, but I've just added a chat window with pi on the backend to start working towards som",
+    "volumeEstimado": 200,
+    "urgencia": "MEDIA",
+    "score": 51,
+    "fatores": {
+      "velocidade": 48,
+      "dorExplicita": 60,
+      "volume": 50.67031326325076,
+      "viabilidade": 46,
+      "recorrencia": 47
+    },
+    "fontes": [
+      "https://news.ycombinator.com/item?id=50792130",
+      "https://news.ycombinator.com/item?id=50757369"
+    ],
+    "amostras": [
+      "I'm not going to share as it's too specific to my usage currently, but I have built something based on OpenOCCT that runs Typescript as CAD. Originally it was just for me to cad with as a friendlier (",
+      "I’ve been using Tailscale for years on the free personal plan. The product has never been enshittified, and it makes my home network very convenient across locations and devices. I couldn’t be more ha"
+    ],
+    "detectadoEm": "2026-12-07T13:41:08.493Z",
+    "estado": "NOVA"
+  },
+  {
     "id": "6o8wim",
     "termo": "for that",
     "dor": "Yes, personalised software is a very useful field. Years ago, it was: is there an app for that? Now that's no longer the bottleneck, and you can make an app as individual as you like. That also means that selling apps gets more and more difficult, because everyone can build her or his own. Or will the AI agent make app",
