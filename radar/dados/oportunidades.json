@@ -1224,5 +1224,28 @@
     ],
     "detectadoEm": "2026-12-05T12:07:46.382Z",
     "estado": "NOVA"
+  },
+  {
+    "id": "vdaaab",
+    "termo": "QuickBooks&#x2F;Xero",
+    "dor": "Formally verified double-entry bookkeeping with a native CLI. It's an open source alternative to QuickBooks&#x2F;Xero. We have some neat features, like our official Stripe integration with free automatic payout splitting so you save on taxes. https:&#x2F;&#x2F;rastrata.com&#x2F;",
+    "volumeEstimado": 100,
+    "urgencia": "MEDIA",
+    "score": 45,
+    "fatores": {
+      "velocidade": 44,
+      "dorExplicita": 30,
+      "volume": 44.09507022321814,
+      "viabilidade": 63,
+      "recorrencia": 46
+    },
+    "fontes": [
+      "https://news.ycombinator.com/item?id=50799701"
+    ],
+    "amostras": [
+      "Formally verified double-entry bookkeeping with a native CLI. It's an open source alternative to QuickBooks&#x2F;Xero. We have some neat features, like our official Stripe integration with free automa"
+    ],
+    "detectadoEm": "2026-12-08T03:35:10.646Z",
+    "estado": "NOVA"
   }
 ]
