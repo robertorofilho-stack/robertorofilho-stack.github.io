@@ -258,6 +258,31 @@
     "estado": "NOVA"
   },
   {
+    "id": "w4ax8n",
+    "termo": "handle emails and help me send them with ease",
+    "dor": "- (maybe a novice question) — but why should I be using this over something like composio? I am really looking for a tool to handle emails and help me send them with ease. the claude connector works but it is limited to a single acc atm.",
+    "volumeEstimado": 200,
+    "urgencia": "MEDIA",
+    "score": 53,
+    "fatores": {
+      "velocidade": 48,
+      "dorExplicita": 60,
+      "volume": 50.67031326325076,
+      "viabilidade": 54,
+      "recorrencia": 47
+    },
+    "fontes": [
+      "https://news.ycombinator.com/item?id=50833784",
+      "https://news.ycombinator.com/item?id=50757369"
+    ],
+    "amostras": [
+      "- (maybe a novice question) — but why should I be using this over something like composio? I am really looking for a tool to handle emails and help me send them with ease. the claude connector works b",
+      "I’ve been using Tailscale for years on the free personal plan. The product has never been enshittified, and it makes my home network very convenient across locations and devices. I couldn’t be more ha"
+    ],
+    "detectadoEm": "2026-12-10T05:44:24.274Z",
+    "estado": "NOVA"
+  },
+  {
     "id": "50effj",
     "termo": "a HTAP system like TiDB + TiFlash with a Postgres-compatible syntax, but LLMs di",
     "dor": "I was actually just recently looking if there is a self-hostable alternative to a HTAP system like TiDB + TiFlash with a Postgres-compatible syntax, but LLMs didn't really pick up on CedarDB yet. These guys know game.",
