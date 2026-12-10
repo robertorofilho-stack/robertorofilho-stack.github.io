@@ -279,7 +279,7 @@
       "- (maybe a novice question) — but why should I be using this over something like composio? I am really looking for a tool to handle emails and help me send them with ease. the claude connector works b",
       "I’ve been using Tailscale for years on the free personal plan. The product has never been enshittified, and it makes my home network very convenient across locations and devices. I couldn’t be more ha"
     ],
-    "detectadoEm": "2026-12-10T05:44:24.274Z",
+    "detectadoEm": "2026-12-10T22:57:52.384Z",
     "estado": "NOVA"
   },
   {
@@ -1294,6 +1294,29 @@
       "in that model, the alternative to being purely extractive is the LLM slopping the forum."
     ],
     "detectadoEm": "2026-12-09T01:54:03.324Z",
+    "estado": "NOVA"
+  },
+  {
+    "id": "5jns6p",
+    "termo": "Claude Artifacts which solves the same problem, but in a model-provider independ",
+    "dor": "I've been working on an alternative to Claude Artifacts which solves the same problem, but in a model-provider independent way at https:&#x2F;&#x2F;immediately.run&#x2F; . The LLM-generated source files are loaded from GitHub directly, transpiled and executed in the visitor's browser. Example immediately.run artifact: ",
+    "volumeEstimado": 100,
+    "urgencia": "MEDIA",
+    "score": 45,
+    "fatores": {
+      "velocidade": 44,
+      "dorExplicita": 30,
+      "volume": 44.09507022321814,
+      "viabilidade": 63,
+      "recorrencia": 46
+    },
+    "fontes": [
+      "https://news.ycombinator.com/item?id=50841702"
+    ],
+    "amostras": [
+      "I've been working on an alternative to Claude Artifacts which solves the same problem, but in a model-provider independent way at https:&#x2F;&#x2F;immediately.run&#x2F; . The LLM-generated source fil"
+    ],
+    "detectadoEm": "2026-12-10T22:57:52.385Z",
     "estado": "NOVA"
   }
 ]
