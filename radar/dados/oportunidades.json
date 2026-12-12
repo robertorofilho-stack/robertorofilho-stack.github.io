@@ -429,6 +429,31 @@
     "estado": "NOVA"
   },
   {
+    "id": "ches3h",
+    "termo": "utility that would rewrite my (rather complicated) ssh config with all the lates",
+    "dor": "I wish there was a utility that would rewrite my (rather complicated) ssh config with all the latest PQC stuff or whatever is available until it’s ready. Ideally it would ssh to my known hosts and configure my ssh to the best it can do considering what’s available at the far end.",
+    "volumeEstimado": 200,
+    "urgencia": "MEDIA",
+    "score": 51,
+    "fatores": {
+      "velocidade": 48,
+      "dorExplicita": 60,
+      "volume": 50.67031326325076,
+      "viabilidade": 46,
+      "recorrencia": 47
+    },
+    "fontes": [
+      "https://news.ycombinator.com/item?id=50783433",
+      "https://news.ycombinator.com/item?id=50860947"
+    ],
+    "amostras": [
+      "I wish there was a utility that would rewrite my (rather complicated) ssh config with all the latest PQC stuff or whatever is available until it’s ready. Ideally it would ssh to my known hosts and con",
+      "Why is there no PDFX or something with just that?"
+    ],
+    "detectadoEm": "2026-12-12T22:21:25.245Z",
+    "estado": "NOVA"
+  },
+  {
     "id": "6o8wim",
     "termo": "for that",
     "dor": "Yes, personalised software is a very useful field. Years ago, it was: is there an app for that? Now that's no longer the bottleneck, and you can make an app as individual as you like. That also means that selling apps gets more and more difficult, because everyone can build her or his own. Or will the AI agent make app",
