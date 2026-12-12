@@ -404,6 +404,31 @@
     "estado": "NOVA"
   },
   {
+    "id": "jfbwnx",
+    "termo": "Nomad which scratches the itch of something a K8S lite, with 80% of the features",
+    "dor": "I haven't come across a decent alternative to Nomad which scratches the itch of something a K8S lite, with 80% of the features but vastly less complexity. Pointers appreciated!",
+    "volumeEstimado": 200,
+    "urgencia": "MEDIA",
+    "score": 51,
+    "fatores": {
+      "velocidade": 48,
+      "dorExplicita": 60,
+      "volume": 50.67031326325076,
+      "viabilidade": 46,
+      "recorrencia": 47
+    },
+    "fontes": [
+      "https://news.ycombinator.com/item?id=50860461",
+      "https://news.ycombinator.com/item?id=50860947"
+    ],
+    "amostras": [
+      "I haven't come across a decent alternative to Nomad which scratches the itch of something a K8S lite, with 80% of the features but vastly less complexity. Pointers appreciated!",
+      "Why is there no PDFX or something with just that?"
+    ],
+    "detectadoEm": "2026-12-12T05:55:31.561Z",
+    "estado": "NOVA"
+  },
+  {
     "id": "6o8wim",
     "termo": "for that",
     "dor": "Yes, personalised software is a very useful field. Years ago, it was: is there an app for that? Now that's no longer the bottleneck, and you can make an app as individual as you like. That also means that selling apps gets more and more difficult, because everyone can build her or his own. Or will the AI agent make app",
