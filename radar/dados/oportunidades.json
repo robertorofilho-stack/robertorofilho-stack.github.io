@@ -563,6 +563,52 @@
     "estado": "NOVA"
   },
   {
+    "id": "nu0ifv",
+    "termo": "AI-Generated Software Is Often No Software at All",
+    "dor": "The Alternative to AI-Generated Software Is Often No Software at All",
+    "volumeEstimado": 400,
+    "urgencia": "MEDIA",
+    "score": 49,
+    "fatores": {
+      "velocidade": 44,
+      "dorExplicita": 30,
+      "volume": 57.9584999435361,
+      "viabilidade": 71,
+      "recorrencia": 46
+    },
+    "fontes": [
+      "https://news.ycombinator.com/item?id=50896680"
+    ],
+    "amostras": [
+      "The Alternative to AI-Generated Software Is Often No Software at All"
+    ],
+    "detectadoEm": "2026-12-15T14:03:27.532Z",
+    "estado": "NOVA"
+  },
+  {
+    "id": "2udqch",
+    "termo": "visibility in the dashboard that you won't receive payments yet",
+    "dor": "This doesn't address what I requested in my post: https:&#x2F;&#x2F;tadhglewis.dev&#x2F;github-sponsors-not-paid&#x2F;#:~:text=the... Why are sponsor accounts approved if they need additional approval after receiving a payment? Why is there no visibility in the dashboard that you won't receive payments yet? It is unacc",
+    "volumeEstimado": 100,
+    "urgencia": "MEDIA",
+    "score": 49,
+    "fatores": {
+      "velocidade": 44,
+      "dorExplicita": 30,
+      "volume": 44.09507022321814,
+      "viabilidade": 79,
+      "recorrencia": 46
+    },
+    "fontes": [
+      "https://news.ycombinator.com/item?id=50897586"
+    ],
+    "amostras": [
+      "This doesn't address what I requested in my post: https:&#x2F;&#x2F;tadhglewis.dev&#x2F;github-sponsors-not-paid&#x2F;#:~:text=the... Why are sponsor accounts approved if they need additional approval"
+    ],
+    "detectadoEm": "2026-12-15T14:03:27.532Z",
+    "estado": "NOVA"
+  },
+  {
     "id": "ches3h",
     "termo": "utility that would rewrite my (rather complicated) ssh config with all the lates",
     "dor": "I wish there was a utility that would rewrite my (rather complicated) ssh config with all the latest PQC stuff or whatever is available until it’s ready. Ideally it would ssh to my known hosts and configure my ssh to the best it can do considering what’s available at the far end.",
