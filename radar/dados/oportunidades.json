@@ -638,6 +638,33 @@
     "estado": "NOVA"
   },
   {
+    "id": "bazjon",
+    "termo": "OpenAI Skydive",
+    "dor": "Opensky – Open-source alternative to OpenAI Skydive",
+    "volumeEstimado": 22500,
+    "urgencia": "MEDIA",
+    "score": 48,
+    "fatores": {
+      "velocidade": 52,
+      "dorExplicita": 30,
+      "volume": 97.12978112823748,
+      "viabilidade": 38,
+      "recorrencia": 48
+    },
+    "fontes": [
+      "https://news.ycombinator.com/item?id=50905062",
+      "https://news.ycombinator.com/item?id=50901733",
+      "https://news.ycombinator.com/item?id=50920909"
+    ],
+    "amostras": [
+      "Opensky – Open-source alternative to OpenAI Skydive",
+      "Show HN: DeskDive – 16 MB Rust open-source alternative to OpenAI Skydive",
+      "Freefall – Open-source alternative to OpenAI Skydive"
+    ],
+    "detectadoEm": "2026-12-16T18:02:37.597Z",
+    "estado": "NOVA"
+  },
+  {
     "id": "91kfab",
     "termo": "time limit on how long they store prompts",
     "dor": "A question I have about Jev is, who are the \"Service Providers\" that they provide prompt information, and why is there no time limit on how long they store prompts? One of the Use Cases marketed is having Jev flag if personal information is contained in text. It's not a strong use case for it really.",
@@ -776,7 +803,7 @@
     "amostras": [
       "The Alternative to AI-Generated Software Is Often No Software at All"
     ],
-    "detectadoEm": "2026-12-16T06:59:38.996Z",
+    "detectadoEm": "2026-12-16T18:02:37.597Z",
     "estado": "NOVA"
   },
   {
@@ -799,7 +826,7 @@
     "amostras": [
       "This doesn't address what I requested in my post: https:&#x2F;&#x2F;tadhglewis.dev&#x2F;github-sponsors-not-paid&#x2F;#:~:text=the... Why are sponsor accounts approved if they need additional approval"
     ],
-    "detectadoEm": "2026-12-16T06:59:38.997Z",
+    "detectadoEm": "2026-12-16T18:02:37.598Z",
     "estado": "NOVA"
   },
   {
@@ -1462,31 +1489,6 @@
       "An alternative to WordPress based on and for a static site generator (astro.build) https:&#x2F;&#x2F;astraeuscms.build&#x2F;"
     ],
     "detectadoEm": "2026-12-14T17:34:37.358Z",
-    "estado": "NOVA"
-  },
-  {
-    "id": "bazjon",
-    "termo": "OpenAI Skydive",
-    "dor": "Show HN: DeskDive – 16 MB Rust open-source alternative to OpenAI Skydive",
-    "volumeEstimado": 3500,
-    "urgencia": "MEDIA",
-    "score": 45,
-    "fatores": {
-      "velocidade": 48,
-      "dorExplicita": 30,
-      "volume": 79.07906696404197,
-      "viabilidade": 38,
-      "recorrencia": 47
-    },
-    "fontes": [
-      "https://news.ycombinator.com/item?id=50905062",
-      "https://news.ycombinator.com/item?id=50901733"
-    ],
-    "amostras": [
-      "Show HN: DeskDive – 16 MB Rust open-source alternative to OpenAI Skydive",
-      "Freefall – Open-source alternative to OpenAI Skydive"
-    ],
-    "detectadoEm": "2026-12-16T06:59:38.996Z",
     "estado": "NOVA"
   }
 ]
