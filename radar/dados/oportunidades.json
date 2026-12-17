@@ -512,6 +512,35 @@
     "estado": "NOVA"
   },
   {
+    "id": "bazjon",
+    "termo": "OpenAI Skydive",
+    "dor": "Opensky – Open-source alternative to OpenAI Skydive",
+    "volumeEstimado": 52500,
+    "urgencia": "MEDIA",
+    "score": 50,
+    "fatores": {
+      "velocidade": 56,
+      "dorExplicita": 30,
+      "volume": 100,
+      "viabilidade": 38,
+      "recorrencia": 49
+    },
+    "fontes": [
+      "https://news.ycombinator.com/item?id=50905062",
+      "https://news.ycombinator.com/item?id=50901733",
+      "https://news.ycombinator.com/item?id=50920909",
+      "https://news.ycombinator.com/item?id=50928492"
+    ],
+    "amostras": [
+      "Opensky – Open-source alternative to OpenAI Skydive",
+      "Show HN: DeskDive – 16 MB Rust open-source alternative to OpenAI Skydive",
+      "Freefall – Open-source alternative to OpenAI Skydive",
+      "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks"
+    ],
+    "detectadoEm": "2026-12-17T06:07:12.959Z",
+    "estado": "NOVA"
+  },
+  {
     "id": "i7ra12",
     "termo": "playing with this toy has to be YouTube or any other \"bad\" thing, nor is it a gi",
     "dor": "The harm described is just a vague allusion to the possibility that the child might watch more YouTube if they don't have the toy, but there's no reason that the alternative to playing with this toy has to be YouTube or any other \"bad\" thing, nor is it a given that LLM toys are even preferable to YouTube in the first p",
@@ -560,33 +589,6 @@
       "My account is banned, so for whomever with [showdead] on: It's unfortunate that the supposed pillar of security dismisses Rust on dubious grounds. Yes, there is agenda coming from Ubuntu. And yet, Rus"
     ],
     "detectadoEm": "2026-10-04T21:33:59.268Z",
-    "estado": "NOVA"
-  },
-  {
-    "id": "bazjon",
-    "termo": "OpenAI Skydive",
-    "dor": "Opensky – Open-source alternative to OpenAI Skydive",
-    "volumeEstimado": 46400,
-    "urgencia": "MEDIA",
-    "score": 49,
-    "fatores": {
-      "velocidade": 52,
-      "dorExplicita": 30,
-      "volume": 100,
-      "viabilidade": 38,
-      "recorrencia": 48
-    },
-    "fontes": [
-      "https://news.ycombinator.com/item?id=50905062",
-      "https://news.ycombinator.com/item?id=50901733",
-      "https://news.ycombinator.com/item?id=50920909"
-    ],
-    "amostras": [
-      "Opensky – Open-source alternative to OpenAI Skydive",
-      "Show HN: DeskDive – 16 MB Rust open-source alternative to OpenAI Skydive",
-      "Freefall – Open-source alternative to OpenAI Skydive"
-    ],
-    "detectadoEm": "2026-12-17T00:14:48.181Z",
     "estado": "NOVA"
   },
   {
@@ -803,7 +805,7 @@
     "amostras": [
       "The Alternative to AI-Generated Software Is Often No Software at All"
     ],
-    "detectadoEm": "2026-12-17T00:14:48.181Z",
+    "detectadoEm": "2026-12-17T06:07:12.960Z",
     "estado": "NOVA"
   },
   {
@@ -826,7 +828,7 @@
     "amostras": [
       "This doesn't address what I requested in my post: https:&#x2F;&#x2F;tadhglewis.dev&#x2F;github-sponsors-not-paid&#x2F;#:~:text=the... Why are sponsor accounts approved if they need additional approval"
     ],
-    "detectadoEm": "2026-12-17T00:14:48.182Z",
+    "detectadoEm": "2026-12-17T06:07:12.961Z",
     "estado": "NOVA"
   },
   {
