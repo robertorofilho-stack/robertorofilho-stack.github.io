@@ -131,6 +131,31 @@
     "estado": "NOVA"
   },
   {
+    "id": "24smy",
+    "termo": "uber",
+    "dor": "Lei Que Aumenta Impostos sobre Bancos e Taxa Big Techs É Sancionada, Diz Planalto · Por que as big techs são trapaceiras tributárias · Sancionada taxação de big techs e de investimentos hoje isentos — Senado Notícias",
+    "volumeEstimado": 2700,
+    "urgencia": "MEDIA",
+    "score": 58,
+    "fatores": {
+      "velocidade": 88,
+      "dorExplicita": 30,
+      "volume": 95.85820945324204,
+      "viabilidade": 30,
+      "recorrencia": 92
+    },
+    "fontes": [
+      "https://trends.google.com/trends/explore?q=uber&geo=BR",
+      "https://news.ycombinator.com/item?id=50855375"
+    ],
+    "amostras": [
+      "Lei Que Aumenta Impostos sobre Bancos e Taxa Big Techs É Sancionada, Diz Planalto · Por que as big techs são trapaceiras tributárias · Sancionada taxação de big techs e de investimentos hoje isentos —",
+      "An open source alternative to Vibe from Uber"
+    ],
+    "detectadoEm": "2026-12-17T00:14:48.180Z",
+    "estado": "NOVA"
+  },
+  {
     "id": "xwiepn",
     "termo": "plex media server malware exploitation",
     "dor": "PSA: Patch your Plex media server before someone hacks it · Hackers Exploit Plex2Shell Flaws to Install Crypto Miners and Linux Proxy Backdoor · Plex2Shell Exploit Chain Weaponized Against Plex Servers Hours After Disclosure",
@@ -180,31 +205,6 @@
       "I'm trying to run tests on my project base, but Mocha seems entirely unwilling to respect my TypeScript configuration so it can build properly. When the test is run, this is the output: Console loggin"
     ],
     "detectadoEm": "2026-11-01T10:34:36.695Z",
-    "estado": "NOVA"
-  },
-  {
-    "id": "24smy",
-    "termo": "uber",
-    "dor": "Uber driver's killing renews scrutiny of non-monetary bond releases in Pennsylvania · Pittsburgh-Area Man Charged With Homicide in Wilkinsburg Woman's Shooting Death · UPDATE: Minersville Police Release Details of Armed Homicide Suspect’s A",
-    "volumeEstimado": 800,
-    "urgencia": "MEDIA",
-    "score": 57,
-    "fatores": {
-      "velocidade": 88,
-      "dorExplicita": 30,
-      "volume": 76.04339287171578,
-      "viabilidade": 38,
-      "recorrencia": 92
-    },
-    "fontes": [
-      "https://trends.google.com/trends/explore?q=uber&geo=BR",
-      "https://news.ycombinator.com/item?id=50855375"
-    ],
-    "amostras": [
-      "Uber driver's killing renews scrutiny of non-monetary bond releases in Pennsylvania · Pittsburgh-Area Man Charged With Homicide in Wilkinsburg Woman's Shooting Death · UPDATE: Minersville Police Relea",
-      "An open source alternative to Vibe from Uber"
-    ],
-    "detectadoEm": "2026-12-13T10:01:48.519Z",
     "estado": "NOVA"
   },
   {
@@ -563,6 +563,33 @@
     "estado": "NOVA"
   },
   {
+    "id": "bazjon",
+    "termo": "OpenAI Skydive",
+    "dor": "Opensky – Open-source alternative to OpenAI Skydive",
+    "volumeEstimado": 46400,
+    "urgencia": "MEDIA",
+    "score": 49,
+    "fatores": {
+      "velocidade": 52,
+      "dorExplicita": 30,
+      "volume": 100,
+      "viabilidade": 38,
+      "recorrencia": 48
+    },
+    "fontes": [
+      "https://news.ycombinator.com/item?id=50905062",
+      "https://news.ycombinator.com/item?id=50901733",
+      "https://news.ycombinator.com/item?id=50920909"
+    ],
+    "amostras": [
+      "Opensky – Open-source alternative to OpenAI Skydive",
+      "Show HN: DeskDive – 16 MB Rust open-source alternative to OpenAI Skydive",
+      "Freefall – Open-source alternative to OpenAI Skydive"
+    ],
+    "detectadoEm": "2026-12-17T00:14:48.181Z",
+    "estado": "NOVA"
+  },
+  {
     "id": "ches3h",
     "termo": "utility that would rewrite my (rather complicated) ssh config with all the lates",
     "dor": "I wish there was a utility that would rewrite my (rather complicated) ssh config with all the latest PQC stuff or whatever is available until it’s ready. Ideally it would ssh to my known hosts and configure my ssh to the best it can do considering what’s available at the far end.",
@@ -635,33 +662,6 @@
       "I love the origins GTA This is awesome but I wish there was a boost or have this be 5x faster, like “killfrenzy” from forever ago"
     ],
     "detectadoEm": "2026-10-22T01:34:20.092Z",
-    "estado": "NOVA"
-  },
-  {
-    "id": "bazjon",
-    "termo": "OpenAI Skydive",
-    "dor": "Opensky – Open-source alternative to OpenAI Skydive",
-    "volumeEstimado": 22500,
-    "urgencia": "MEDIA",
-    "score": 48,
-    "fatores": {
-      "velocidade": 52,
-      "dorExplicita": 30,
-      "volume": 97.12978112823748,
-      "viabilidade": 38,
-      "recorrencia": 48
-    },
-    "fontes": [
-      "https://news.ycombinator.com/item?id=50905062",
-      "https://news.ycombinator.com/item?id=50901733",
-      "https://news.ycombinator.com/item?id=50920909"
-    ],
-    "amostras": [
-      "Opensky – Open-source alternative to OpenAI Skydive",
-      "Show HN: DeskDive – 16 MB Rust open-source alternative to OpenAI Skydive",
-      "Freefall – Open-source alternative to OpenAI Skydive"
-    ],
-    "detectadoEm": "2026-12-16T18:02:37.597Z",
     "estado": "NOVA"
   },
   {
@@ -803,7 +803,7 @@
     "amostras": [
       "The Alternative to AI-Generated Software Is Often No Software at All"
     ],
-    "detectadoEm": "2026-12-16T18:02:37.597Z",
+    "detectadoEm": "2026-12-17T00:14:48.181Z",
     "estado": "NOVA"
   },
   {
@@ -826,7 +826,7 @@
     "amostras": [
       "This doesn't address what I requested in my post: https:&#x2F;&#x2F;tadhglewis.dev&#x2F;github-sponsors-not-paid&#x2F;#:~:text=the... Why are sponsor accounts approved if they need additional approval"
     ],
-    "detectadoEm": "2026-12-16T18:02:37.598Z",
+    "detectadoEm": "2026-12-17T00:14:48.182Z",
     "estado": "NOVA"
   },
   {
