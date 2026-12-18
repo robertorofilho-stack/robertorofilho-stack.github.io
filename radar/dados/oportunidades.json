@@ -457,7 +457,7 @@
     "id": "bazjon",
     "termo": "OpenAI Skydive",
     "dor": "Opensky – Open-source alternative to OpenAI Skydive",
-    "volumeEstimado": 64000,
+    "volumeEstimado": 64100,
     "urgencia": "MEDIA",
     "score": 51,
     "fatores": {
@@ -478,10 +478,10 @@
       "Opensky – Open-source alternative to OpenAI Skydive",
       "Show HN: DeskDive – 16 MB Rust open-source alternative to OpenAI Skydive",
       "Freefall – Open-source alternative to OpenAI Skydive",
-      "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks",
+      "Open-source alternative to OpenAI Skydive. Talk, it clicks",
       "Show HN: Tachyhand – open-source, local alternative to Skydive"
     ],
-    "detectadoEm": "2026-12-17T22:51:19.464Z",
+    "detectadoEm": "2026-12-18T02:26:28.748Z",
     "estado": "NOVA"
   },
   {
