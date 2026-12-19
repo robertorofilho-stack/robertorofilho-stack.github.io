@@ -454,38 +454,6 @@
     "estado": "NOVA"
   },
   {
-    "id": "bazjon",
-    "termo": "OpenAI Skydive",
-    "dor": "Opensky – Open-source alternative to OpenAI Skydive",
-    "volumeEstimado": 92900,
-    "urgencia": "MEDIA",
-    "score": 51,
-    "fatores": {
-      "velocidade": 60,
-      "dorExplicita": 30,
-      "volume": 100,
-      "viabilidade": 38,
-      "recorrencia": 51
-    },
-    "fontes": [
-      "https://news.ycombinator.com/item?id=50905062",
-      "https://news.ycombinator.com/item?id=50901733",
-      "https://news.ycombinator.com/item?id=50920909",
-      "https://news.ycombinator.com/item?id=50928492",
-      "https://news.ycombinator.com/item?id=50938624",
-      "https://news.ycombinator.com/item?id=50947359"
-    ],
-    "amostras": [
-      "Opensky – Open-source alternative to OpenAI Skydive",
-      "Open-source ~30 MB Go alternative to OpenAI Skydive",
-      "Show HN: DeskDive – 16 MB Rust open-source alternative to OpenAI Skydive",
-      "Freefall – Open-source alternative to OpenAI Skydive",
-      "Open-source alternative to OpenAI Skydive. Talk, it clicks"
-    ],
-    "detectadoEm": "2026-12-19T00:36:42.664Z",
-    "estado": "NOVA"
-  },
-  {
     "id": "6o8wim",
     "termo": "for that",
     "dor": "Yes, personalised software is a very useful field. Years ago, it was: is there an app for that? Now that's no longer the bottleneck, and you can make an app as individual as you like. That also means that selling apps gets more and more difficult, because everyone can build her or his own. Or will the AI agent make app",
@@ -592,6 +560,38 @@
       "My account is banned, so for whomever with [showdead] on: It's unfortunate that the supposed pillar of security dismisses Rust on dubious grounds. Yes, there is agenda coming from Ubuntu. And yet, Rus"
     ],
     "detectadoEm": "2026-10-04T21:33:59.268Z",
+    "estado": "NOVA"
+  },
+  {
+    "id": "bazjon",
+    "termo": "OpenAI Skydive",
+    "dor": "Opensky – Open-source alternative to OpenAI Skydive",
+    "volumeEstimado": 94100,
+    "urgencia": "MEDIA",
+    "score": 48,
+    "fatores": {
+      "velocidade": 45,
+      "dorExplicita": 30,
+      "volume": 100,
+      "viabilidade": 38,
+      "recorrencia": 51
+    },
+    "fontes": [
+      "https://news.ycombinator.com/item?id=50905062",
+      "https://news.ycombinator.com/item?id=50901733",
+      "https://news.ycombinator.com/item?id=50920909",
+      "https://news.ycombinator.com/item?id=50928492",
+      "https://news.ycombinator.com/item?id=50938624",
+      "https://news.ycombinator.com/item?id=50947359"
+    ],
+    "amostras": [
+      "Opensky – Open-source alternative to OpenAI Skydive",
+      "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "Show HN: DeskDive – 16 MB Rust open-source alternative to OpenAI Skydive",
+      "Freefall – Open-source alternative to OpenAI Skydive",
+      "Open-source alternative to OpenAI Skydive. Talk, it clicks"
+    ],
+    "detectadoEm": "2026-12-19T06:22:48.166Z",
     "estado": "NOVA"
   },
   {
