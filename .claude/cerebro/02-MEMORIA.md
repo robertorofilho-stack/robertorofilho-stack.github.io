@@ -5,6 +5,21 @@
 
 ---
 
+## 2026-12
+
+### 2026-12-20 — Acesso ao Cérebro mestre a partir da nuvem: conferido
+
+**Pedido:** "consegue acessar toda a memória, diretores, gerentes, skills, hologramas?"
+**Feito:** `add_repo` (leitura) + clone raso de `cerebro-backup` em `/home/user/cerebro-backup` (37.447 arquivos, 4,7 GB,
+último sync 20/12 20:07). Inventário vivo: 258 skills, 166 agentes (17 diretores), 1.309 memórias na raiz + subpastas,
+20 tarefas agendadas, holograma com 2.037 nós e 8.378 ligações. Gerentes = rotinas dentro dos diretores (ex.: Vendas).
+**Achado:** 738 memórias sem ponteiro em nenhum dos 3 índices (`MEMORY`, `MEMORY-ARQUIVO`, `MEMORY-macbook`) —
+legíveis por busca, invisíveis ao carregamento automático do Mac. Os números "111 skills / 7 diretores" deste repo estão defasados.
+**Limite:** na nuvem leio e busco tudo; não executo o que depende do Mac/servidor (JARBAS, LaunchAgents, sessões logadas).
+Escrita no mestre só com autorização explícita do operador (lição de 03/11).
+
+---
+
 ## 2026-11
 
 ### 2026-11-03 — Curso de edição com IA: produzido na nuvem (31/10), passado ao Mac e à venda desde 01/11
