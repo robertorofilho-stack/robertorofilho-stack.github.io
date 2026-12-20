@@ -7,6 +7,15 @@
 
 ## 2026-12
 
+### 2026-12-20 (b) — 854 memórias órfãs do mestre reconectadas (branch, aguardando merge)
+
+**Pedido:** "Sim. Resolva". **Feito no mestre**, branch `claude/reconectar-memorias-orfas-20-12` (commit 721c4c1): 854 ponteiros
+no `MEMORY-ARQUIVO.md` por tema (87 leis/ordens, 67 gotchas, 50 feedbacks…) + 1 linha no `MEMORY.md` (22 KB) para a memória
+`memorias-orfas-reconectadas-20-12`. Verificado: 0 órfãs/0 quebrados (529 → 1384), fusor idempotente, testes OK, merge limpo no master.
+**Gotcha:** linha de índice cujo link já existe é descartada pelo fusor (unidade = link) → toda linha nova precisa de link único.
+Testar a fusão gravando em cópia, não só com `--simular` (o simular dizia OK e a linha sumia).
+**Pendente:** merge no master (autorização do operador); reconferir quais das 87 leis seguem em vigor.
+
 ### 2026-12-20 — Acesso ao Cérebro mestre a partir da nuvem: conferido
 
 **Pedido:** "consegue acessar toda a memória, diretores, gerentes, skills, hologramas?"
