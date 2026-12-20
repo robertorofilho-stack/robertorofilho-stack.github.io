@@ -566,7 +566,7 @@
     "id": "bazjon",
     "termo": "OpenAI Skydive",
     "dor": "Opensky – Open-source alternative to OpenAI Skydive",
-    "volumeEstimado": 96100,
+    "volumeEstimado": 96000,
     "urgencia": "MEDIA",
     "score": 48,
     "fatores": {
@@ -574,7 +574,7 @@
       "dorExplicita": 30,
       "volume": 100,
       "viabilidade": 38,
-      "recorrencia": 51
+      "recorrencia": 50
     },
     "fontes": [
       "https://news.ycombinator.com/item?id=50905062",
@@ -591,7 +591,7 @@
       "Freefall – Open-source alternative to OpenAI Skydive",
       "Open-source alternative to OpenAI Skydive. Talk, it clicks"
     ],
-    "detectadoEm": "2026-12-20T13:28:16.814Z",
+    "detectadoEm": "2026-12-20T18:33:02.198Z",
     "estado": "NOVA"
   },
   {
