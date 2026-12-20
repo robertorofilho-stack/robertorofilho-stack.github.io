@@ -566,7 +566,7 @@
     "id": "bazjon",
     "termo": "OpenAI Skydive",
     "dor": "Opensky – Open-source alternative to OpenAI Skydive",
-    "volumeEstimado": 95900,
+    "volumeEstimado": 96100,
     "urgencia": "MEDIA",
     "score": 48,
     "fatores": {
@@ -591,7 +591,7 @@
       "Freefall – Open-source alternative to OpenAI Skydive",
       "Open-source alternative to OpenAI Skydive. Talk, it clicks"
     ],
-    "detectadoEm": "2026-12-20T06:29:41.154Z",
+    "detectadoEm": "2026-12-20T13:28:16.814Z",
     "estado": "NOVA"
   },
   {
