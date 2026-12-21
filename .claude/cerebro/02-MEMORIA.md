@@ -7,6 +7,19 @@
 
 ## 2026-12
 
+### 2026-12-21 (b) — Alma do Cérebro: "quero tudo" — merge no master + 50 arquivos acrescentados
+
+**Pedido:** "Eu fui claro. Quero tudo" → "Coloque na mesma pasta. Acrescente." → "Religuei os Macs".
+**Feito:**
+- As 2 branches do mestre entraram no `master`, com o índice íntegro (0 órfãs).
+- O gerador ganhou: prompt sem máscara, índice de dados sensíveis, transcrições e conversas legíveis, todo o texto não-.md em tar.xz e a lista dos binários.
+- 50 arquivos acrescentados à mesma pasta do Drive, com tamanho conferido.
+- Script `enviar-alma-ao-drive.sh` para o Mac levar os binários (~4,3 GB) e, com `--com-cofre`, o cofre.
+**Lições:**
+1. O Mac mini aparece no Remote Control, mas as pastas constam `not_available` para sessão na nuvem. O que é só do Mac vira script para rodar lá.
+2. Pasta do Drive compartilhada leva junto as subpastas: compartilhar arquivo solto, nunca a pasta.
+3. Há tokens gravados no git do mestre: rotacionar os que estiverem ativos.
+
 ### 2026-12-21 — "Alma do Cérebro": o Cérebro inteiro num prompt + anexos, no Google Drive
 
 **Pedido:** "junte tudo em um prompt… tudo tudo tudo… não me alucine"; depois "quero telefones, CPFs, senhas, chaves";
