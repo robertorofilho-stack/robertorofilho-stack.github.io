@@ -7,6 +7,18 @@
 
 ## 2026-12
 
+### 2026-12-21 — "Alma do Cérebro": o Cérebro inteiro num prompt + anexos, no Google Drive
+
+**Pedido:** "junte tudo em um prompt… tudo tudo tudo… não me alucine"; depois "quero telefones, CPFs, senhas, chaves";
+depois "coloque no Google Drive, pasta alma do cérebro".
+**Feito:** `gerar-prompt-total.py` no mestre (branch `claude/prompt-total-alma-do-cerebro-21-12`): prompt de 2,4 MB
+(~670 mil tokens) que cobre 100% dos itens, com segredo e dado pessoal mascarados, + anexos integrais sem máscara
+(11.630 .md, 18 partes + 2 volumes). 22 arquivos no Drive, conferidos pelo tamanho.
+**Lições:** (1) o conector do Drive recusa arquivo acima de ~7 MB → dividir entre arquivos; (2) "tudo num prompt" é
+fisicamente impossível (≈100 MB de texto) → prompt-índice completo + anexos integrais; (3) os valores das chaves não
+estão no git, só os nomes; (4) teste de merge com `checkout -- .` contamina a área de trabalho → testar em clone ou worktree.
+**Pendente:** merge das 2 branches do mestre no master (autorização do operador).
+
 ### 2026-12-20 (b) — 854 memórias órfãs do mestre reconectadas (branch, aguardando merge)
 
 **Pedido:** "Sim. Resolva". **Feito no mestre**, branch `claude/reconectar-memorias-orfas-20-12` (commit 721c4c1): 854 ponteiros
