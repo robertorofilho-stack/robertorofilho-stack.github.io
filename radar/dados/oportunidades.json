@@ -563,38 +563,6 @@
     "estado": "NOVA"
   },
   {
-    "id": "bazjon",
-    "termo": "OpenAI Skydive",
-    "dor": "Opensky – Open-source alternative to OpenAI Skydive",
-    "volumeEstimado": 96500,
-    "urgencia": "MEDIA",
-    "score": 48,
-    "fatores": {
-      "velocidade": 45,
-      "dorExplicita": 30,
-      "volume": 100,
-      "viabilidade": 38,
-      "recorrencia": 50
-    },
-    "fontes": [
-      "https://news.ycombinator.com/item?id=50905062",
-      "https://news.ycombinator.com/item?id=50901733",
-      "https://news.ycombinator.com/item?id=50920909",
-      "https://news.ycombinator.com/item?id=50928492",
-      "https://news.ycombinator.com/item?id=50938624",
-      "https://news.ycombinator.com/item?id=50947359"
-    ],
-    "amostras": [
-      "Opensky – Open-source alternative to OpenAI Skydive",
-      "Open-source ~30 MB Go alternative to OpenAI Skydive",
-      "Show HN: DeskDive – 16 MB Rust open-source alternative to OpenAI Skydive",
-      "Freefall – Open-source alternative to OpenAI Skydive",
-      "Open-source alternative to OpenAI Skydive. Talk, it clicks"
-    ],
-    "detectadoEm": "2026-12-21T02:15:35.110Z",
-    "estado": "NOVA"
-  },
-  {
     "id": "ches3h",
     "termo": "utility that would rewrite my (rather complicated) ssh config with all the lates",
     "dor": "I wish there was a utility that would rewrite my (rather complicated) ssh config with all the latest PQC stuff or whatever is available until it’s ready. Ideally it would ssh to my known hosts and configure my ssh to the best it can do considering what’s available at the far end.",
@@ -978,6 +946,38 @@
       "I am building a security lab environment inside Microsoft Azure and am currently stuck trying to deploy Filebeat 8.15.0 to two backend web servers running Ubuntu Server (22.04/24.04 LTS) [2.1]. The Se"
     ],
     "detectadoEm": "2026-11-07T20:16:14.510Z",
+    "estado": "NOVA"
+  },
+  {
+    "id": "bazjon",
+    "termo": "OpenAI Skydive",
+    "dor": "Opensky – Open-source alternative to OpenAI Skydive",
+    "volumeEstimado": 96700,
+    "urgencia": "MEDIA",
+    "score": 45,
+    "fatores": {
+      "velocidade": 30,
+      "dorExplicita": 30,
+      "volume": 100,
+      "viabilidade": 38,
+      "recorrencia": 50
+    },
+    "fontes": [
+      "https://news.ycombinator.com/item?id=50905062",
+      "https://news.ycombinator.com/item?id=50901733",
+      "https://news.ycombinator.com/item?id=50920909",
+      "https://news.ycombinator.com/item?id=50928492",
+      "https://news.ycombinator.com/item?id=50938624",
+      "https://news.ycombinator.com/item?id=50947359"
+    ],
+    "amostras": [
+      "Opensky – Open-source alternative to OpenAI Skydive",
+      "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "Show HN: DeskDive – 16 MB Rust open-source alternative to OpenAI Skydive",
+      "Freefall – Open-source alternative to OpenAI Skydive",
+      "Open-source alternative to OpenAI Skydive. Talk, it clicks"
+    ],
+    "detectadoEm": "2026-12-21T19:07:35.596Z",
     "estado": "NOVA"
   },
   {
