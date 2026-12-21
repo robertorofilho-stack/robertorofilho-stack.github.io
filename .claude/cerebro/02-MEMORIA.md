@@ -7,6 +7,17 @@
 
 ## 2026-11
 
+### 2026-12-20 — Técnica "vira e inclina" (Reel Aquele 3D) → Diretor de Impressão
+
+Pedido: Reel DgvfTzzhew8 + "Aprende essa técnica. Ensina ao diretor de impressão". Reel: mini Jesus (shredderrich,
+MakerWorld) sentado 42% suporte/35 min → cabeça pra baixo reto 18%/29 min → inclinado 20–22° 1%/27 min; base pequena =
+brim. Feito: `.claude/helpers/impressao/orientar.py` (testa ~600 posições, ranking de menos suporte, aviso de brim, posição
+mais estável, `--salvar` grava STL girado) + lição `ORIENTACAO.md` (regra, quando não usar, passo a passo, limites).
+Teste: boneco sentado de teste 22% → 3%. Bug achado e corrigido no teste: 1ª versão punha a peça numa ponta (8 mm²) →
+apoio < 10 mm² agora desclassifica. Conserto: `assistir-video.py` usava gemini-2.5 (saiu do OpenRouter em 12/2026) →
+aliases `~google/gemini-pro-latest` / `-flash-latest`. Missão ao Mac (cerebro-servidor): instalar a lição na skill do
+Diretor de Impressão. Fusion 360 (26/11): resultado ainda não confirmado.
+
 ### 2026-11-26 — Aula Fusion 360 (2D ao cubo, Aula 01) → Diretor de Impressão
 
 Pedido: "Assiste. Baixa o arquivo. Aprende. Ensina ao meu diretor de impressão." Vídeo rJsezCJ40l8 = "Aula Autodesk Fusion 360

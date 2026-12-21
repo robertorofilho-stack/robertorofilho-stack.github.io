@@ -15,7 +15,7 @@ Limite honesto: é a leitura do Gemini, não transcrição literal. Número cita
 """
 import argparse, base64, json, os, re, subprocess, sys, tempfile, time, urllib.request, urllib.error
 
-MODELOS = {"pro": "google/gemini-2.5-pro", "flash": "google/gemini-2.5-flash"}
+MODELOS = {"pro": "~google/gemini-pro-latest", "flash": "~google/gemini-flash-latest"}  # aliases: 2.5 saiu do ar em 12/2026
 PERGUNTA = ("Assista o vídeo inteiro e devolva em português: (1) resumo fiel em 10-15 tópicos com os passos "
             "EXATOS ensinados (ferramentas, serviços, preços, configurações, números citados, com minutagem); "
             "(2) qual produto/oferta o autor vende, se houver; (3) afirmações exageradas ou duvidosas. "

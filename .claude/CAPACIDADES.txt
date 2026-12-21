@@ -21,6 +21,7 @@ helper:memoria_viva
 helper:mutacao
 helper:narrar_prep
 helper:noticia-em-video
+helper:orientar
 helper:pagina-poesia
 helper:pagina-temas
 helper:rubrica
