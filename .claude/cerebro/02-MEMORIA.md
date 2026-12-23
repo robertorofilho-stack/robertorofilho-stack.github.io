@@ -7,6 +7,15 @@
 
 ## 2026-11
 
+### 2026-12-23 — Reel @varunmahaan_ "scan do iPhone → sala 3D em código" (DhRFNEaouOB)
+
+Setup: app grátis "3D Model Anything" (Wes Bos, iPhone/iPad **Pro** com LiDAR, RoomPlan da Apple) → exporta ZIP →
+repo wesbos/3d-model-anything (MIT, 3,7k★, traz skill `.agents/skills/scan-to-threejs` e demos de escritório) → Claude Code
+reconstrói em Three.js e confere com as fotos; vista dollhouse/caminhada/cima/wireframe. Autor avisa: não é 1 clique,
+conferir medidas. Não tínhamos (nada no mestre). Usos para ele: tour 3D do consultório no site; hipótese de serviço
+Vitrine IA (tour virtual barato para clínica/imóvel/Airbnb vs Matterport) — sem prova de demanda ainda. Bloqueio:
+saber se o iPhone dele é Pro (LiDAR).
+
 ### 2026-12-23 — Reel @falandonerd "3 skills grátis do Claude pra vídeo" → temos?
 
 Reel DhRIn99BjbH: Lemo-Opuscar (lemomo-ai/lemo-opuscar, 99 estilos de filme em código), Blender Skills
