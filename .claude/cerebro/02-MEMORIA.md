@@ -13,8 +13,11 @@ Setup: app grátis "3D Model Anything" (Wes Bos, iPhone/iPad **Pro** com LiDAR, 
 repo wesbos/3d-model-anything (MIT, 3,7k★, traz skill `.agents/skills/scan-to-threejs` e demos de escritório) → Claude Code
 reconstrói em Three.js e confere com as fotos; vista dollhouse/caminhada/cima/wireframe. Autor avisa: não é 1 clique,
 conferir medidas. Não tínhamos (nada no mestre). Usos para ele: tour 3D do consultório no site; hipótese de serviço
-Vitrine IA (tour virtual barato para clínica/imóvel/Airbnb vs Matterport) — sem prova de demanda ainda. Bloqueio:
-saber se o iPhone dele é Pro (LiDAR).
+Vitrine IA (tour virtual barato para clínica/imóvel/Airbnb vs Matterport) — sem prova de demanda ainda.
+**Aparelhos dele:** iPhone 17 Pro (TEM LiDAR → escaneia) · iPad Air 13" M4 (SEM LiDAR → só vê/importa). Pasta criada no
+Drive dele: "Scan 3D" (id 1GEkKMFEq6UKu3ikXJZ9c70GRTLjAiiD3) — ele exporta o ZIP do app para lá; eu baixo, extraio em
+data/captures-in/<sala>/ do repo wesbos e rodo a skill scan-to-threejs (Node 22.12+, Python+Pillow). Demo pública do
+escritório do Wes: wesbos.github.io/3d-model-anything. Fotos do consultório = privadas (nunca no repo público).
 
 ### 2026-12-23 — Reel @falandonerd "3 skills grátis do Claude pra vídeo" → temos?
 
