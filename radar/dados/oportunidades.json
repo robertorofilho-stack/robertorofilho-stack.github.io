@@ -56,6 +56,31 @@
     "estado": "NOVA"
   },
   {
+    "id": "1vjos",
+    "termo": "free",
+    "dor": "Kenya declares end of Ebola outbreak after 42-day countdown · Kenya declares end to Ebola outbreak after 42 days with no new cases · Kenya declared Ebola-free after 42 days with no new infections",
+    "volumeEstimado": 600,
+    "urgencia": "MEDIA",
+    "score": 61,
+    "fatores": {
+      "velocidade": 88,
+      "dorExplicita": 30,
+      "volume": 75.24265865788546,
+      "viabilidade": 55,
+      "recorrencia": 92
+    },
+    "fontes": [
+      "https://trends.google.com/trends/explore?q=free&geo=US",
+      "https://news.ycombinator.com/item?id=50947509"
+    ],
+    "amostras": [
+      "Kenya declares end of Ebola outbreak after 42-day countdown · Kenya declares end to Ebola outbreak after 42 days with no new cases · Kenya declared Ebola-free after 42 days with no new infections",
+      "I Made an Alternative to IDM Free Open Source 3X Faster"
+    ],
+    "detectadoEm": "2026-12-23T10:17:46.194Z",
+    "estado": "NOVA"
+  },
+  {
     "id": "e0he6w",
     "termo": "fitness",
     "dor": "2026 Fitness Olympia Prejudging Report & Analysis · 2026 Fit Model Olympia Results — Shealynn Burnett Wins · Bodybuilding Just Invented a Division for People Who Don’t Want the Bodybuilder Look",
