@@ -131,6 +131,33 @@
     "estado": "NOVA"
   },
   {
+    "id": "tgvsky",
+    "termo": "tmz news",
+    "dor": "Brandi Glanville Facing Eviction Days Before Christmas · Brandi Glanville Allegedly Facing Eviction Over Unpaid Bills After Promoting GoFundMe · Brandi Glanville facing eviction from LA apartment days after saying she can't afford doctor's ",
+    "volumeEstimado": 1000,
+    "urgencia": "MEDIA",
+    "score": 60,
+    "fatores": {
+      "velocidade": 92,
+      "dorExplicita": 30,
+      "volume": 88.95483473603939,
+      "viabilidade": 38,
+      "recorrencia": 93
+    },
+    "fontes": [
+      "https://trends.google.com/trends/explore?q=tmz%20news&geo=US",
+      "https://news.ycombinator.com/item?id=51007072",
+      "https://news.ycombinator.com/item?id=50995615"
+    ],
+    "amostras": [
+      "Brandi Glanville Facing Eviction Days Before Christmas · Brandi Glanville Allegedly Facing Eviction Over Unpaid Bills After Promoting GoFundMe · Brandi Glanville facing eviction from LA apartment days",
+      "Show HN: FPC News – a free alternative to Ground News",
+      "Show HN: NewsNest – A self-hosted alternative to Google News and Discover"
+    ],
+    "detectadoEm": "2026-12-23T02:30:38.331Z",
+    "estado": "NOVA"
+  },
+  {
     "id": "shbevd",
     "termo": "top 5 news",
     "dor": "Defense-Update Daily Top 5 News · The top 5 Chicagoland news stories of 2026 · Copper price forecast for 2027: Can the metals market's fading AI trade rally?",
