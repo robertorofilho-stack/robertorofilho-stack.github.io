@@ -143,6 +143,39 @@ html,body{background:transparent!important}
 """
 
 
+def _earshot(pedido, saida):
+    """Efeito sonoro real do earshot (MIT, CPU, 922 sons renderizados em código; github.com/Leonxlnx/earshot).
+    Procura o binário em $EARSHOT_BIN ou no PATH. Sem earshot → None (a montagem cai no efeito sintetizado antigo)."""
+    exe = os.environ.get("EARSHOT_BIN") or shutil.which("earshot")
+    if not exe:
+        return None
+    r = subprocess.run([exe, "make", pedido, "-o", saida], capture_output=True, text=True, timeout=180)
+    return saida if r.returncode == 0 and os.path.exists(saida) else None
+
+
+def _efeitos(tmp, cortes, total):
+    """Trilha de efeitos: impacto no quadro 0 (o gancho) + whoosh em cada corte de cena. Volume baixo, sob a voz."""
+    impacto = _earshot("a deep wide boom impact", os.path.join(tmp, "es_boom.wav"))
+    whoosh = _earshot("a soft cinematic whoosh", os.path.join(tmp, "es_whoosh.wav")) if cortes else None
+    saida = os.path.join(tmp, "efeitos.wav")
+    if not impacto:                                       # sem earshot: o boom sintetizado de antes, só no gancho
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i",
+                        "aevalsrc='0.9*sin(2*PI*(55+400*exp(-12*t))*t)*exp(-5*t)':s=44100:d=0.6", "-ac", "2", saida],
+                       check=True)
+        return saida
+    ins, fil = ["-i", impacto], ["[0:a]volume=0.8[e0]"]
+    if whoosh:
+        for k, c in enumerate(cortes, 1):
+            ms = max(int((c - 0.25) * 1000), 0)          # o whoosh "puxa" o corte: começa 0,25 s antes
+            ins += ["-i", whoosh]; fil.append(f"[{k}:a]volume=0.45,adelay={ms}|{ms}[e{k}]")
+    n = len(fil)
+    fil.append("".join(f"[e{k}]" for k in range(n)) + f"amix=inputs={n}:duration=longest:normalize=0,"
+               f"apad=whole_dur={total + 0.5:.2f}[out]")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", *ins, "-filter_complex", ";".join(fil), "-map", "[out]",
+                    "-ar", "44100", "-ac", "2", saida], check=True)
+    return saida
+
+
 def montar(segmentos, cfg, saida, renderizar, css, perfil, destaque):
     tmp = tempfile.mkdtemp(prefix="bv-")
     usados, creditos, pausa = set(), [], float(cfg.get("pausa", 0.45))
@@ -197,12 +230,13 @@ def montar(segmentos, cfg, saida, renderizar, css, perfil, destaque):
             f.write(f"file '{w}'\n")
     voz = os.path.join(tmp, "voz.wav")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", la, voz], check=True)
-    boom = os.path.join(tmp, "boom.wav")
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i",
-                    "aevalsrc='0.9*sin(2*PI*(55+400*exp(-12*t))*t)*exp(-5*t)':s=44100:d=0.6", "-ac", "2", boom], check=True)
     quadros = os.path.join(tmp, "q"); os.makedirs(quadros)
     renderizar(paginas, 30, quadros, png=True)
     total = sum(d for _, d in faixas)
+    cortes, t = [], 0.0
+    for _, d in faixas[:-1]:
+        t += d; cortes.append(t)
+    boom = _efeitos(tmp, cortes, total)
     if cfg.get("musica") == "suave":                        # trilha própria sintetizada (sem direito autoral)
         boom = os.path.join(tmp, "pad.wav")
         acorde = "+".join(f"0.05*sin(2*PI*{f}*t)" for f in (130.8, 196.0, 261.6, 329.6))

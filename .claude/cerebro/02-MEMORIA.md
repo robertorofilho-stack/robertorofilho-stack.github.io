@@ -7,6 +7,16 @@
 
 ## 2026-11
 
+### 2026-12-23 — Reel @falandonerd "3 skills grátis do Claude pra vídeo" → temos?
+
+Reel DhRIn99BjbH: Lemo-Opuscar (lemomo-ai/lemo-opuscar, 99 estilos de filme em código), Blender Skills
+(arjun988/blender-skills, 94 skills, MIT) e Earshot (Leonxlnx/earshot, 922 efeitos sonoros em código, MIT). Conferido no
+mestre: **Lemo-Opuscar JÁ instalado** (11/11, plugin lemo-opuscar@lemolab, tier core; voz/música não) e usado na Vitrine
+(18/12); **Blender instalado** (MacBook 26/10, mini no Diretor de Impressão), mas o **pacote Blender Skills NÃO**;
+**Earshot NÃO**. Feito: Earshot instalado e testado na nuvem (whoosh, boom, ding gerados) e ligado à Fábrica
+(`banco_videos._efeitos`: impacto no gancho + whoosh 0,25 s antes de cada corte; sem earshot cai no boom antigo; poesia
+intacta). Missão ao Mac: instalar earshot (plugin + EARSHOT_BIN) e o pacote Blender Skills para o Diretor de Impressão.
+
 ### 2026-12-20 — Técnica "vira e inclina" (Reel Aquele 3D) → Diretor de Impressão
 
 Pedido: Reel DgvfTzzhew8 + "Aprende essa técnica. Ensina ao diretor de impressão". Reel: mini Jesus (shredderrich,

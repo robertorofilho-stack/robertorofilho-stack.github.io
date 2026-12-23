@@ -55,3 +55,15 @@ Custo HeyGen (medido 02/10/2026): ~US$ 4,7/min (gêmeo digital 1080p) → Reel d
 10 20 * * * cd ~/robertorofilho-stack.github.io/.claude/helpers/volume && NODE_PATH=$(npm root -g) python3 pagina-poesia.py --config paginas/poesia.json --quantos 1 >> ~/esteira/poesia.log 2>&1
 ```
 Só autores mortos há mais de 70 anos (o script recusa os outros). Para vídeos melhores, exporte `PEXELS_API_KEY` e `PIXABAY_API_KEY`.
+
+## Efeitos sonoros (earshot) — 23/12/2026
+
+`banco_videos.montar` agora põe **impacto no gancho** e **whoosh em cada corte** com o earshot (MIT, só CPU, 922 sons
+renderizados em código, sem arquivo de áudio de terceiros: github.com/Leonxlnx/earshot). Instalar uma vez:
+
+```bash
+python3 -m venv ~/.earshot && ~/.earshot/bin/pip install "earshot @ git+https://github.com/Leonxlnx/earshot"
+export EARSHOT_BIN=~/.earshot/bin/earshot      # ou pôr o binário no PATH
+```
+
+Sem earshot, cai no boom sintetizado antigo (nada quebra). Poesia (`musica: "suave"`) continua só com a trilha calma.
