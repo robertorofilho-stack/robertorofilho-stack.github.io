@@ -515,3 +515,12 @@ conhecimento em arquivo compõe.
 **Links:** [[APRENDIZADO-PROJETO-SUPREMO]] [[04-PLAYBOOKS]] [[05-DECISOES]]
 
 ---
+
+## 2026-12-23 — Alma do Cérebro: os demais repositórios
+- Os 22 repositórios do operador além do mestre foram acrescentados à pasta do Drive "alma do cérebro" em 41 arquivos:
+  - texto legível;
+  - pacote exato com imagens e vídeos;
+  - índice de dados sensíveis.
+- O gerador fica no mestre (`gerar-anexo-repositorios.py`).
+- Aprendizado: `add_repo` em lote, depois clonar em sequência. Público vai sem credencial, com `GIT_LFS_SKIP_SMUDGE=1`. Os 21 clones levaram cerca de 2 min.
+- Pendente no Mac: binários do mestre (~4,3 GB) e o cofre, via `enviar-alma-ao-drive.sh --com-cofre`.
