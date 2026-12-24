@@ -7,6 +7,16 @@
 
 ## 2026-11
 
+### 2026-12-24 — PROMPT MESTRE ElegooSlicer (enviado pelo Roberto) → v2 no Diretor de Impressão
+
+Arquivo dele: manual tela a tela do ElegooSlicer 1.5.3.5 (pt/en, valores de fábrica da CC2). Bom como mapa, mas
+contrariava as leis do mestre: Timelapse e nivelamento automático como opções neutras (Timelapse só com LAN Only,
+proibido; nivelamento ligado = erro 704) e sem Nível 3, cores das bandejas, preço, sessão única. Feito: v2 = v1
+inteira (diff: só 4 linhas estendidas) + Leis 2b + "vira e inclina" 2c + correções §13; instalada no mestre
+(`skills/diretor-de-impressao/PROMPT-MESTRE-ELEGOOSLICER.md` + ORIENTACAO.md + orientar.py, ponteiro no SKILL.md,
+memória e índice) — push direto no master do cerebro-backup (a nuvem TEM escrita). Missão do orientar.py ao servidor
+deixa de depender da sessão desconectada.
+
 ### 2026-12-23 — Reel @varunmahaan_ "scan do iPhone → sala 3D em código" (DhRFNEaouOB)
 
 Setup: app grátis "3D Model Anything" (Wes Bos, iPhone/iPad **Pro** com LiDAR, RoomPlan da Apple) → exporta ZIP →
