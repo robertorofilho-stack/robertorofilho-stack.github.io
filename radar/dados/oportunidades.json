@@ -745,6 +745,31 @@
     "estado": "NOVA"
   },
   {
+    "id": "zebvem",
+    "termo": "store a list of your books in; consider Zotero",
+    "dor": "If you are looking for a tool to store a list of your books in; consider Zotero. It's not just a reference manager for academic works. I use it to maintain a catalogue of my home library (around 1,500 books, mostly ficion). It's really nice to be able to export a list of titles to CSV and have that on your phone (or us",
+    "volumeEstimado": 200,
+    "urgencia": "MEDIA",
+    "score": 48,
+    "fatores": {
+      "velocidade": 48,
+      "dorExplicita": 30,
+      "volume": 50.67031326325076,
+      "viabilidade": 70,
+      "recorrencia": 47
+    },
+    "fontes": [
+      "https://news.ycombinator.com/item?id=51006560",
+      "https://news.ycombinator.com/item?id=51048397"
+    ],
+    "amostras": [
+      "If you are looking for a tool to store a list of your books in; consider Zotero. It's not just a reference manager for academic works. I use it to maintain a catalogue of my home library (around 1,500",
+      "Claude wrote and installed an app on my phone without any app store involvement. A pdf&#x2F;cbz&#x2F;epub reader. I've read two books with it so far... and it's the best I've ever tried. I used to lik"
+    ],
+    "detectadoEm": "2026-12-25T14:50:40.634Z",
+    "estado": "NOVA"
+  },
+  {
     "id": "91kfab",
     "termo": "time limit on how long they store prompts",
     "dor": "A question I have about Jev is, who are the \"Service Providers\" that they provide prompt information, and why is there no time limit on how long they store prompts? One of the Use Cases marketed is having Jev flag if personal information is contained in text. It's not a strong use case for it really.",
