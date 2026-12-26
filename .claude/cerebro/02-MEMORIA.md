@@ -7,6 +7,14 @@
 
 ## 2026-11
 
+### 2026-12-26 — Reel @lacreative3d (chave de casa impressa pelo 3D Builds) → aprendido
+
+Método = Claude 3D Builds (já integrado 24/12): foto → modelo → personaliza → animação → teste de torção → 3MF.
+Teste do próprio vídeo: fator de segurança 1,0 (no limite) → chave plástica não é produto; produto = cabeça de chave
+personalizada sobre a chave de metal. Formato de conteúdo: série "365 dias, ep. N", objeto real × impresso, CTA salvar +
+comentar palavra (DM). Gravado no mestre (`aula-lacreative3d-chave-3d-builds-26-12`). Bloqueios: OpenRouter sem saldo
+(vídeo exige US$ 1) e vidIQ sem créditos → os outros Reels dele não foram assistidos.
+
 ### 2026-12-24 — PROMPT MESTRE ElegooSlicer (enviado pelo Roberto) → v2 no Diretor de Impressão
 
 Arquivo dele: manual tela a tela do ElegooSlicer 1.5.3.5 (pt/en, valores de fábrica da CC2). Bom como mapa, mas
