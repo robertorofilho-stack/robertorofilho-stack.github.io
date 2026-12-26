@@ -7,6 +7,13 @@
 
 ## 2026-11
 
+### 2026-12-26 — As ideias do @lacreative3d (351 vídeos) → estudo no Diretor de Impressão
+
+Instagram bloqueia leitura sem login e vidIQ zerou; caminho que funcionou: `yt-dlp --flat-playlist -J` no TikTok do
+criador (351 legendas + views, sem baixar vídeo). Tema campeão: personalização com nome/logo (mediana 8,7 mil × 5,3 mil).
+Estudo e lista completa no mestre (`skills/diretor-de-impressao/estudos/`). **Método reutilizável:** criador de
+Instagram → procurar o mesmo @ no TikTok → yt-dlp lista tudo com legenda e views.
+
 ### 2026-12-26 — Reel @lacreative3d (chave de casa impressa pelo 3D Builds) → aprendido
 
 Método = Claude 3D Builds (já integrado 24/12): foto → modelo → personaliza → animação → teste de torção → 3MF.
