@@ -1618,5 +1618,28 @@
     ],
     "detectadoEm": "2026-12-14T17:34:37.358Z",
     "estado": "NOVA"
+  },
+  {
+    "id": "9tcyrm",
+    "termo": "Artificial Analysis",
+    "dor": "Anyone know of a trustworthy alternative to Artificial Analysis? This is obviously hogwash. There is ZERO chance that a model that refuses to do any ML, LLM, Crypto, Compression, or serious math scored this highly. They're using some de-nerfed top-sekret version and acting like it's the same model... or just lying.",
+    "volumeEstimado": 100,
+    "urgencia": "MEDIA",
+    "score": 45,
+    "fatores": {
+      "velocidade": 44,
+      "dorExplicita": 30,
+      "volume": 44.09507022321814,
+      "viabilidade": 63,
+      "recorrencia": 46
+    },
+    "fontes": [
+      "https://news.ycombinator.com/item?id=51056911"
+    ],
+    "amostras": [
+      "Anyone know of a trustworthy alternative to Artificial Analysis? This is obviously hogwash. There is ZERO chance that a model that refuses to do any ML, LLM, Crypto, Compression, or serious math score"
+    ],
+    "detectadoEm": "2026-12-26T07:23:41.154Z",
+    "estado": "NOVA"
   }
 ]
