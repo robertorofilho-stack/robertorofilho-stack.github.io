@@ -7,6 +7,12 @@
 
 ## 2026-11
 
+### 2026-12-26 — Galeria com fotos das ideias do @lacreative3d (artifact privado)
+
+Pedido: "lista com fotos de todas as ideias". Feito: página claude.ai/artifact/EyDJUazzmdcr5VXpPpgk94 (privada) —
+20 ideias para vender no topo + os 351 vídeos com capa, busca, filtro por tema e ordem por views/data. Capas baixadas
+das URLs de `thumbnails` que o yt-dlp já devolve (sem login). Testada em 390 px e 1280 px: 0 imagem quebrada, 0 erro.
+
 ### 2026-12-26 — As ideias do @lacreative3d (351 vídeos) → estudo no Diretor de Impressão
 
 Instagram bloqueia leitura sem login e vidIQ zerou; caminho que funcionou: `yt-dlp --flat-playlist -J` no TikTok do
