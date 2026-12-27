@@ -912,6 +912,31 @@
     "estado": "NOVA"
   },
   {
+    "id": "o8o3qi",
+    "termo": "meta forum for this conversation I'm not aware of any general rule against on-si",
+    "dor": "> I think we’re also not supposed to talk about moderation here but I wish there was a meta forum for this conversation I'm not aware of any general rule against on-site discussion of this site's moderation. I've seen, multiple times in the past, dang engage in public discussion on that topic on this site, rather than ",
+    "volumeEstimado": 200,
+    "urgencia": "MEDIA",
+    "score": 47,
+    "fatores": {
+      "velocidade": 48,
+      "dorExplicita": 30,
+      "volume": 50.67031326325076,
+      "viabilidade": 63,
+      "recorrencia": 47
+    },
+    "fontes": [
+      "https://news.ycombinator.com/item?id=51070544",
+      "https://news.ycombinator.com/item?id=51070406"
+    ],
+    "amostras": [
+      "> I think we’re also not supposed to talk about moderation here but I wish there was a meta forum for this conversation I'm not aware of any general rule against on-site discussion of this site's mode",
+      "Its just new accounts less than a month old Additionally if you have a previous account that has gotten into trouble or shadowbanned without knowing it, your next account will be too I think we’re als"
+    ],
+    "detectadoEm": "2026-12-27T05:54:44.780Z",
+    "estado": "NOVA"
+  },
+  {
     "id": "nu0ifv",
     "termo": "AI-Generated Software Is Often No Software at All",
     "dor": "The Alternative to AI-Generated Software Is Often No Software at All",
