@@ -7,6 +7,12 @@
 
 ## 2026-11
 
+### 2026-12-30 — BRONCA: vídeo de teste com placeholder colorido ("lixo")
+
+Mandei os testes dos formatos novos com barras de teste, degradês rosa/roxo e bip no lugar da voz. Lição: teste técnico com
+placeholder é interno — confiro e reporto em texto; ao Roberto só vai vídeo com material real (voz dele, padrão médico). Prova de
+que a produção não piora: mesma config antiga na montagem antiga e na nova = 240/240 quadros idênticos e áudio com o mesmo MD5.
+
 ### 2026-12-30 — União da edição de vídeo: montagem com formatos, ênfases e rodízio
 
 A montagem automática do médico (mestre, `projetos/media-engine/rotinas/`) ganhou: cena com imagem real viva (push-in, fundo
