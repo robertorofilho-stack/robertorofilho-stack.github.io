@@ -7,6 +7,14 @@
 
 ## 2026-11
 
+### 2026-12-30 — PROMPT MESTRE de vídeo para o Muse (Meta)
+
+Pedido: "tudo que o Cérebro sabe de edição de vídeo em um prompt MD". Método: 7 subagentes destiladores em paralelo
+(leis · pipeline · motion · 3D/camadas · IA · roteiro/ganchos · formatos/esteiras), brief comum com proibições (sem
+chave, IP, e-mail, paciente), depois montagem + anexo de números vigentes e decisões abertas. Resultado: ~8 mil linhas,
+guardado no mestre (privado) no Diretor de Edição. **Método reutilizável** para "ensinar outro motor": fan-out por
+frente → seção por agente → anexo de conflitos → varredura de segredos → dividir em partes que caibam no chat do outro motor.
+
 ### 2026-12-26 — Galeria com fotos das ideias do @lacreative3d (artifact privado)
 
 Pedido: "lista com fotos de todas as ideias". Feito: página claude.ai/artifact/EyDJUazzmdcr5VXpPpgk94 (privada) —
