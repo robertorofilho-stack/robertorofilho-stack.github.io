@@ -7,6 +7,14 @@
 
 ## 2026-11
 
+### 2026-12-30 — LEI: todo vídeo lê o Prompt Mestre de vídeo e varia as ferramentas pelo tema
+
+Ordem do Roberto: "todos os vídeos que você vai fazer, você vai ver esse prompt completo… usa essas ferramentas, mais de uma,
+sempre dinâmico, sempre mudando". Feito no mestre: §9 (matriz TEMA→FERRAMENTAS + rodízio) no prompt; `router-hook.mjs` injeta a
+lei em todo pedido de vídeo (testado: dispara em "reel", não em "bitcoin"); bloco da lei em 42 skills/agentes de vídeo, nas
+esteiras diárias e na governança; ficha `governanca/RODIZIO-VIDEO.md`. Sala das IAs (Duet): lição nº 187 (fixar como regra
+é com o Roberto/juiz). Aqui: `reels` e `viral` apontam para o prompt. Limite: os montadores em Python fazem formato fixo.
+
 ### 2026-12-30 — PROMPT MESTRE de vídeo para o Muse (Meta)
 
 Pedido: "tudo que o Cérebro sabe de edição de vídeo em um prompt MD". Método: 7 subagentes destiladores em paralelo

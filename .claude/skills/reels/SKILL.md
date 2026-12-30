@@ -4,6 +4,9 @@ description: Cria roteiros completos de Reels, TikTok ou Shorts, prontos para fi
 argument-hint: "[tema ou quantidade + tema]"
 ---
 
+> 🎬 **Lei 30/12/2026 — todo vídeo:** antes de produzir, ler o PROMPT MESTRE DE VÍDEO do Cérebro (mestre privado: `claude-config/skills/diretor-de-edicao/PROMPT-MESTRE-VIDEO-MUSE.md`; nos Macs `~/.claude/skills/diretor-de-edicao/`) — §8 números vigentes + §9 matriz TEMA→FERRAMENTAS. Classificar o tema, combinar gancho POV + 1 BASE + 1–3 ÊNFASES, variar pelo rodízio (`governanca/RODIZIO-VIDEO.md` no mestre) e registrar a combinação. Sem o mestre na máquina (web/CI): declarar na entrega que a matriz não foi lida.
+
+
 # Roteiros de vídeo curto
 
 **Pedido:** $ARGUMENTS
