@@ -7,6 +7,15 @@
 
 ## 2026-11
 
+### 2026-12-30 — União da edição de vídeo: montagem com formatos, ênfases e rodízio
+
+A montagem automática do médico (mestre, `projetos/media-engine/rotinas/`) ganhou: cena com imagem real viva (push-in, fundo
+desfocado, tom frio), `enfases.py` (carimbo MITO/VERDADE, círculo, seta, varredura, contador + SFX 1 quadro depois) e `rodizio.py`
+(combinação repetida = recusada; registra em `governanca/RODIZIO-VIDEO.md`). Formatos prontos: raio-X real (melhor resultado do
+médico, 3.562 views) e mito × verdade. Teste: 1080×1920, 30 fps, −14,1 LUFS, ~40 s por vídeo de 13 s. **Bronca do próprio teste:**
+carimbo verde sumia no fundo verde → placa clara atrás por padrão. Avisado em 56 arquivos de diretores/skills/rotinas, memória-resumo
+`uniao-edicao-video-prompt-montagem-rodizio-30-12` no mestre, Duet lições 187 e 188. Falta: montadores do Falar e da Vitrine usarem `enfases.py`.
+
 ### 2026-12-30 — LEI: todo vídeo lê o Prompt Mestre de vídeo e varia as ferramentas pelo tema
 
 Ordem do Roberto: "todos os vídeos que você vai fazer, você vai ver esse prompt completo… usa essas ferramentas, mais de uma,
