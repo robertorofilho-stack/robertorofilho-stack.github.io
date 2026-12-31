@@ -385,6 +385,33 @@
     "estado": "NOVA"
   },
   {
+    "id": "wgxj2a",
+    "termo": "steamos, would that be a good choice in your opinion",
+    "dor": "A friend of mine said i should instead use bazzite as an alternative to steamos, would that be a good choice in your opinion?",
+    "volumeEstimado": 300,
+    "urgencia": "MEDIA",
+    "score": 53,
+    "fatores": {
+      "velocidade": 52,
+      "dorExplicita": 60,
+      "volume": 54.52846290306455,
+      "viabilidade": 46,
+      "recorrencia": 48
+    },
+    "fontes": [
+      "https://news.ycombinator.com/item?id=51136192",
+      "https://news.ycombinator.com/item?id=51138455",
+      "https://news.ycombinator.com/item?id=51134725"
+    ],
+    "amostras": [
+      "A friend of mine said i should instead use bazzite as an alternative to steamos, would that be a good choice in your opinion?",
+      "I’m happy to share all my traces for the mostly open source development I do. Wish there was a service you could attach to coding harnesses that would dump your traces for selected projects in an onli",
+      "> Version 26.12 of the niri scrollable-tiling Wayland compositor has been released. I never got into tiling window managers, nor much into wayland, excluding a brief stint with kde-wayland (which work"
+    ],
+    "detectadoEm": "2026-12-31T21:54:09.699Z",
+    "estado": "NOVA"
+  },
+  {
     "id": "50effj",
     "termo": "a HTAP system like TiDB + TiFlash with a Postgres-compatible syntax, but LLMs di",
     "dor": "I was actually just recently looking if there is a self-hostable alternative to a HTAP system like TiDB + TiFlash with a Postgres-compatible syntax, but LLMs didn't really pick up on CedarDB yet. These guys know game.",
